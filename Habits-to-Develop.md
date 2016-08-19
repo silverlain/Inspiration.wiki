@@ -5,4 +5,4 @@
 # Groom well
 # Make time for family and friends
 # Keep discovering what your passions are and keep working to make those your work
-# Take the purple pill every day - love others, respect yourself
+# Take the purple pill - love others, respect yourself
